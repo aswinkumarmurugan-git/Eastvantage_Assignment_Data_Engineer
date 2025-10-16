@@ -1,0 +1,49 @@
+===========================================
+   Project Setup Guide - Data ETL Assignment
+===========================================
+
+Project: Data Engineer ETL Assignment
+
+-------------------------------------------
+
+
+1  CREATE AND ACTIVATE VIRTUAL ENVIRONMENT
+-------------------------------------------
+# Create a virtual environment
+python -m venv venv
+
+# Activate the environment
+# (Windows)
+venv\Scripts\activate
+
+# (Mac / Linux)
+source venv/bin/activate
+
+-------------------------------------------
+
+2  INSTALL REQUIRED DEPENDENCIES
+-------------------------------------------
+# Install all required Python packages
+
+pip install -r requirements.txt
+
+
+-------------------------------------------
+
+3  RUN THE SCRIPTS
+-------------------------------------------
+
+# 1. SQL-only solution
+
+python sql_solution.py
+
+# -> Generates file: output_sql.csv
+
+# 2. Pandas-based solution
+
+python pandas_solution.py
+
+# -> Generates file: output_pandas.csv
+
+
+
